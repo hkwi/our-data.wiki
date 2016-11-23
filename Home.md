@@ -1,1 +1,16 @@
-Welcome to the our-data wiki!
+簡単そうでうまくできていないこと
+- 自治体の一覧
+   - 総務省自治体コードから作れる
+- 幼稚園・保育園・こども園の一覧
+- 日本の祝日を取得する方法
+
+技術要素
+- 住所の表現
+  - 共通基盤語彙 `ic`
+  - `dcterms:Location`
+- 日時の表現
+  - RSS
+  - iCalendar
+  - DCMI
+    - `dc:`, `dcterms`
+    - DCMI-Period
