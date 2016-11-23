@@ -8,6 +8,8 @@
 - 住所の表現
   - 共通基盤語彙 `ic`
   - `dcterms:Location`
+  - vCard ADR
+  - `http://schema.org/address`
 - 日時の表現
   - RSS
   - iCalendar
