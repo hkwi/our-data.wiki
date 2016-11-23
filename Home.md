@@ -8,10 +8,11 @@
 
 技術要素
 - 住所の表現
+  - openstreetmap の[体系化](http://wiki.openstreetmap.org/wiki/JA:%E4%BD%8F%E6%89%80)
   - 共通基盤語彙 `ic`
+  - `http://schema.org/address`
   - `dcterms:Location`
   - vCard ADR
-  - `http://schema.org/address`
 - 日時の表現
   - RSS
   - iCalendar
