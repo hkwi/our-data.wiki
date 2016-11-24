@@ -19,3 +19,6 @@
   - DCMI
     - `dc:`, `dcterms`
     - DCMI-Period
+
+参考
+- https://www.niem.gov/
