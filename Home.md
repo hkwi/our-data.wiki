@@ -22,3 +22,7 @@
 
 参考
 - https://www.niem.gov/
+
+情報を出す場所
+- https://ja.localwiki.org/
+
